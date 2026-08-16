@@ -1,0 +1,1897 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>हेअर डॉक्टर क्लिनिक व हेअर ट्रान्सप्लांट सेंटर | Dr. Sushma</title>
+
+    <meta name="description" content="हेअर डॉक्टर क्लिनिक व हेअर ट्रान्सप्लांट सेंटर - Dr. Sushma. सोलापूर आणि पंढरपूर येथे Hair Transplant, Hair Fall Treatment आणि Hair Restoration सेवा.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #222;
+            background: #fff;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        /* TOP BAR */
+        .topbar {
+            background: #123c35;
+            color: white;
+            padding: 9px 0;
+            font-size: 14px;
+        }
+
+        .topbar-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+        }
+
+        /* HEADER */
+        header {
+            background: white;
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+        }
+
+        .navbar {
+            min-height: 75px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: #d5a44b;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 24px;
+        }
+
+        .logo-text h2 {
+            color: #123c35;
+            font-size: 19px;
+            line-height: 1.2;
+        }
+
+        .logo-text span {
+            font-size: 12px;
+            color: #777;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        nav a {
+            font-size: 15px;
+            font-weight: 600;
+            color: #333;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #c28d35;
+        }
+
+        .nav-btn {
+            background: #c8953f;
+            color: white !important;
+            padding: 11px 18px;
+            border-radius: 30px;
+        }
+
+        .menu-btn {
+            display: none;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 650px;
+            background:
+                linear-gradient(rgba(11,50,43,0.82), rgba(11,50,43,0.78)),
+                url("https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=1600&q=85")
+                center/cover;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 720px;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.15);
+            border: 1px solid rgba(255,255,255,0.3);
+            padding: 8px 18px;
+            border-radius: 30px;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+
+        .hero h1 {
+            font-size: 52px;
+            line-height: 1.15;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #e2b75e;
+        }
+
+        .hero p {
+            font-size: 19px;
+            color: #f0f0f0;
+            margin-bottom: 30px;
+            max-width: 650px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 25px;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-primary {
+            background: #d5a44b;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #b9842d;
+            transform: translateY(-2px);
+        }
+
+        .btn-white {
+            background: white;
+            color: #123c35;
+        }
+
+        .btn-white:hover {
+            background: #f2f2f2;
+        }
+
+        /* STATS */
+        .stats {
+            background: #f8f6f1;
+            padding: 35px 0;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            text-align: center;
+        }
+
+        .stat {
+            border-right: 1px solid #ddd;
+        }
+
+        .stat:last-child {
+            border-right: none;
+        }
+
+        .stat h3 {
+            font-size: 31px;
+            color: #123c35;
+        }
+
+        .stat p {
+            color: #666;
+        }
+
+        /* SECTION */
+        section {
+            padding: 85px 0;
+        }
+
+        .section-heading {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 50px;
+        }
+
+        .section-heading small {
+            color: #c8953f;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .section-heading h2 {
+            font-size: 38px;
+            color: #123c35;
+            margin: 8px 0 12px;
+        }
+
+        .section-heading p {
+            color: #666;
+        }
+
+        /* ABOUT */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .doctor-photo {
+            height: 520px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        }
+
+        .doctor-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .about-text small {
+            color: #c8953f;
+            font-weight: bold;
+        }
+
+        .about-text h2 {
+            font-size: 40px;
+            color: #123c35;
+            margin: 10px 0 20px;
+        }
+
+        .about-text p {
+            color: #666;
+            margin-bottom: 18px;
+        }
+
+        .doctor-name {
+            font-size: 22px;
+            font-weight: bold;
+            color: #123c35;
+        }
+
+        .feature-list {
+            margin: 25px 0;
+            list-style: none;
+        }
+
+        .feature-list li {
+            margin: 12px 0;
+            font-weight: 600;
+        }
+
+        .feature-list li::before {
+            content: "✓";
+            color: #c8953f;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        /* SERVICES */
+        .services {
+            background: #f8faf8;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 35px 25px;
+            border-radius: 16px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+            transition: 0.3s;
+            border-bottom: 3px solid transparent;
+        }
+
+        .service-card:hover {
+            transform: translateY(-7px);
+            border-bottom-color: #c8953f;
+        }
+
+        .service-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 14px;
+            background: #edf5f2;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .service-card h3 {
+            color: #123c35;
+            margin-bottom: 10px;
+            font-size: 21px;
+        }
+
+        .service-card p {
+            color: #666;
+            font-size: 15px;
+        }
+
+        /* WHY US */
+        .why-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .why-image {
+            border-radius: 20px;
+            overflow: hidden;
+            height: 500px;
+        }
+
+        .why-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .why-list {
+            display: grid;
+            gap: 20px;
+        }
+
+        .why-item {
+            display: flex;
+            gap: 18px;
+            padding: 20px;
+            border-radius: 12px;
+            background: #f8faf8;
+        }
+
+        .why-icon {
+            min-width: 50px;
+            height: 50px;
+            background: #123c35;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 21px;
+        }
+
+        .why-item h3 {
+            color: #123c35;
+            margin-bottom: 5px;
+        }
+
+        .why-item p {
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* GALLERY */
+        .gallery {
+            background: #f8f6f1;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .gallery-card {
+            position: relative;
+            height: 320px;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        .gallery-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.5s;
+        }
+
+        .gallery-card:hover img {
+            transform: scale(1.06);
+        }
+
+        .gallery-label {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0,0,0,0.85));
+            color: white;
+            padding: 35px 20px 18px;
+            font-weight: bold;
+        }
+
+        /* BRANCHES */
+        .branches {
+            background: #123c35;
+            color: white;
+        }
+
+        .branches .section-heading h2 {
+            color: white;
+        }
+
+        .branches .section-heading p {
+            color: #d5e2df;
+        }
+
+        .branch-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        .branch-card {
+            background: white;
+            color: #222;
+            padding: 35px;
+            border-radius: 18px;
+        }
+
+        .branch-card h3 {
+            color: #123c35;
+            font-size: 25px;
+            margin-bottom: 15px;
+        }
+
+        .branch-card p {
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .branch-phone {
+            display: inline-block;
+            margin-top: 15px;
+            color: #123c35;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        /* TESTIMONIALS */
+        .reviews {
+            background: #fff;
+        }
+
+        .review-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .review-card {
+            background: #f8faf8;
+            padding: 30px;
+            border-radius: 15px;
+        }
+
+        .stars {
+            color: #d5a44b;
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        .review-card p {
+            color: #555;
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+
+        .review-name {
+            color: #123c35;
+            font-weight: bold;
+        }
+
+        /* FAQ */
+        .faq {
+            background: #f8f6f1;
+        }
+
+        .faq-container {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        details {
+            background: white;
+            margin-bottom: 12px;
+            padding: 20px 25px;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        summary {
+            color: #123c35;
+            font-weight: bold;
+            font-size: 17px;
+        }
+
+        details p {
+            color: #666;
+            padding-top: 15px;
+        }
+
+        /* APPOINTMENT */
+        .appointment {
+            background:
+                linear-gradient(rgba(18,60,53,0.93), rgba(18,60,53,0.93)),
+                url("https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1600&q=85")
+                center/cover;
+            color: white;
+        }
+
+        .appointment-grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .appointment-text h2 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .appointment-text p {
+            color: #dce8e5;
+            margin-bottom: 25px;
+        }
+
+        .contact-box {
+            margin-top: 20px;
+        }
+
+        .contact-box div {
+            margin: 10px 0;
+        }
+
+        .form {
+            background: white;
+            padding: 35px;
+            border-radius: 18px;
+        }
+
+        .form h3 {
+            color: #123c35;
+            font-size: 25px;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form input,
+        .form select,
+        .form textarea {
+            width: 100%;
+            padding: 13px 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            outline: none;
+            font-family: inherit;
+            font-size: 15px;
+        }
+
+        .form textarea {
+            height: 100px;
+            resize: vertical;
+        }
+
+        .form button {
+            width: 100%;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #092b26;
+            color: white;
+            padding: 50px 0 20px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.3fr 1fr 1fr;
+            gap: 50px;
+            margin-bottom: 35px;
+        }
+
+        footer h3 {
+            margin-bottom: 15px;
+        }
+
+        footer p,
+        footer a {
+            color: #c8d4d1;
+            font-size: 14px;
+        }
+
+        footer a {
+            display: block;
+            margin: 8px 0;
+        }
+
+        .copyright {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 20px;
+            text-align: center;
+            color: #aebbb8;
+            font-size: 13px;
+        }
+
+        /* WHATSAPP */
+        .whatsapp {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            background: #25D366;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            z-index: 1000;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 900px) {
+
+            nav {
+                display: none;
+                position: absolute;
+                top: 75px;
+                left: 0;
+                right: 0;
+                background: white;
+                flex-direction: column;
+                padding: 25px;
+                box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            }
+
+            nav.active {
+                display: flex;
+            }
+
+            .menu-btn {
+                display: block;
+            }
+
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 25px;
+            }
+
+            .stat {
+                border-right: none;
+            }
+
+            .about-grid,
+            .why-grid,
+            .appointment-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .service-grid,
+            .gallery-grid,
+            .review-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .branch-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            .topbar-content {
+                flex-direction: column;
+                text-align: center;
+                gap: 3px;
+            }
+
+            .navbar {
+                min-height: 68px;
+            }
+
+            nav {
+                top: 68px;
+            }
+
+            .logo-text h2 {
+                font-size: 15px;
+            }
+
+            .logo-text span {
+                font-size: 10px;
+            }
+
+            .logo-icon {
+                width: 40px;
+                height: 40px;
+                font-size: 19px;
+            }
+
+            .hero {
+                min-height: 600px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            section {
+                padding: 60px 0;
+            }
+
+            .section-heading h2 {
+                font-size: 30px;
+            }
+
+            .about-text h2 {
+                font-size: 31px;
+            }
+
+            .doctor-photo {
+                height: 400px;
+            }
+
+            .service-grid,
+            .gallery-grid,
+            .review-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-card {
+                height: 280px;
+            }
+
+            .why-image {
+                height: 350px;
+            }
+
+            .appointment-text h2 {
+                font-size: 30px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .form {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+    <div class="container topbar-content">
+        <span>🏥 Hair Transplant & Hair Restoration Specialist</span>
+        <span>📞 Appointment: 08855054343</span>
+    </div>
+</div>
+
+<!-- HEADER -->
+<header>
+    <div class="container navbar">
+
+        <a href="#home" class="logo">
+            <div class="logo-icon">✦</div>
+
+            <div class="logo-text">
+                <h2>हेअर डॉक्टर क्लिनिक</h2>
+                <span>Hair Transplant Centre</span>
+            </div>
+        </a>
+
+        <nav id="navigation">
+            <a href="#home">Home</a>
+            <a href="#about">Dr. Sushma</a>
+            <a href="#services">Services</a>
+            <a href="#gallery">Results</a>
+            <a href="#branches">Branches</a>
+            <a href="#contact" class="nav-btn">Appointment</a>
+        </nav>
+
+        <div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+    </div>
+</header>
+
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <div class="hero-badge">
+                ✨ Advanced Hair Restoration Care
+            </div>
+
+            <h1>
+                तुमचे केस, तुमचा <span>आत्मविश्वास</span>
+            </h1>
+
+            <p>
+                हेअर डॉक्टर क्लिनिक व हेअर ट्रान्सप्लांट सेंटरमध्ये
+                आधुनिक Hair Transplant आणि Hair Restoration उपचारांसह
+                तुमच्या केसांच्या समस्यांसाठी योग्य मार्गदर्शन.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">
+                    Book Consultation
+                </a>
+
+                <a href="tel:08855054343" class="btn btn-white">
+                    📞 Call Now
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- STATS -->
+<section class="stats">
+
+    <div class="container stats-grid">
+
+        <div class="stat">
+            <h3>2</h3>
+            <p>Clinic Branches</p>
+        </div>
+
+        <div class="stat">
+            <h3>100%</h3>
+            <p>Personalized Care</p>
+        </div>
+
+        <div class="stat">
+            <h3>✓</h3>
+            <p>Professional Consultation</p>
+        </div>
+
+        <div class="stat">
+            <h3>★</h3>
+            <p>Patient Focused Care</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT DOCTOR -->
+<section id="about">
+
+    <div class="container about-grid">
+
+        <div class="doctor-photo">
+
+            <img
+                src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=900&q=85"
+                alt="Dr. Sushma Hair Doctor"
+            >
+
+        </div>
+
+        <div class="about-text">
+
+            <small>MEET YOUR DOCTOR</small>
+
+            <h2>Dr. Sushma</h2>
+
+            <div class="doctor-name">
+                Hair Doctor & Hair Transplant Specialist
+            </div>
+
+            <p>
+                केस गळणे, टक्कल पडणे आणि Hair Restoration यांसारख्या
+                समस्यांसाठी योग्य तपासणी, मार्गदर्शन आणि वैयक्तिक
+                उपचार योजना देण्यावर आमचा भर आहे.
+            </p>
+
+            <p>
+                प्रत्येक रुग्णाच्या केसांची स्थिती आणि गरजेनुसार
+                उपचाराचा योग्य पर्याय निवडण्यासाठी consultation
+                करण्यात येते.
+            </p>
+
+            <ul class="feature-list">
+                <li>Personalized Hair Consultation</li>
+                <li>Advanced Hair Restoration Solutions</li>
+                <li>Patient-focused Treatment Planning</li>
+                <li>Modern Clinic Environment</li>
+            </ul>
+
+            <a href="#contact" class="btn btn-primary">
+                Book Consultation
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SERVICES -->
+<section class="services" id="services">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <small>OUR SERVICES</small>
+
+            <h2>Hair & Scalp Care</h2>
+
+            <p>
+                तुमच्या केसांच्या समस्येनुसार योग्य उपचार आणि
+                professional consultation.
+            </p>
+
+        </div>
+
+
+        <div class="service-grid">
+
+            <div class="service-card">
+
+                <div class="service-icon">🧑‍🦲</div>
+
+                <h3>Hair Transplant</h3>
+
+                <p>
+                    केस गळतीमुळे झालेल्या टक्कल भागासाठी
+                    Hair Transplant consultation आणि treatment planning.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-icon">✨</div>
+
+                <h3>FUE Hair Transplant</h3>
+
+                <p>
+                    FUE technique संदर्भात consultation आणि
+                    योग्य treatment planning.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-icon">💎</div>
+
+                <h3>DHI Hair Transplant</h3>
+
+                <p>
+                    DHI hair restoration option बद्दल
+                    professional assessment आणि guidance.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-icon">🧔</div>
+
+                <h3>Beard Transplant</h3>
+
+                <p>
+                    दाढीतील कमी असलेल्या भागांसाठी
+                    beard restoration consultation.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-icon">💇</div>
+
+                <h3>Hair Fall Treatment</h3>
+
+                <p>
+                    Hair fall च्या कारणांचे assessment करून
+                    योग्य treatment approach निवडण्यास मदत.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-icon">🔬</div>
+
+                <h3>Scalp Consultation</h3>
+
+                <p>
+                    Scalp आणि hair condition चे assessment करून
+                    personalized care plan.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- WHY CHOOSE US -->
+<section>
+
+    <div class="container why-grid">
+
+        <div class="why-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1000&q=85"
+                alt="Modern Hair Clinic"
+            >
+
+        </div>
+
+
+        <div>
+
+            <div class="section-heading" style="text-align:left;margin-bottom:30px;">
+
+                <small>WHY CHOOSE US</small>
+
+                <h2>केसांच्या उपचारासाठी योग्य मार्गदर्शन</h2>
+
+                <p>
+                    तुमच्या केसांच्या गरजेनुसार consultation पासून
+                    treatment planning पर्यंत patient-focused approach.
+                </p>
+
+            </div>
+
+
+            <div class="why-list">
+
+                <div class="why-item">
+
+                    <div class="why-icon">✓</div>
+
+                    <div>
+                        <h3>Personalized Consultation</h3>
+
+                        <p>
+                            प्रत्येक रुग्णासाठी वेगळी केसांची स्थिती
+                            आणि गरज लक्षात घेऊन consultation.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="why-item">
+
+                    <div class="why-icon">♥</div>
+
+                    <div>
+                        <h3>Patient Care</h3>
+
+                        <p>
+                            उपचार प्रक्रियेत patient comfort आणि
+                            योग्य information ला महत्त्व.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="why-item">
+
+                    <div class="why-icon">★</div>
+
+                    <div>
+                        <h3>Modern Approach</h3>
+
+                        <p>
+                            आधुनिक hair restoration options बद्दल
+                            योग्य assessment आणि guidance.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <small>OUR WORK</small>
+
+            <h2>Hair Transformation</h2>
+
+            <p>
+                खालील images सध्या demo आहेत.
+                नंतर तुमच्या clinic चे actual Before/After photos येथे लावता येतील.
+            </p>
+
+        </div>
+
+
+        <div class="gallery-grid">
+
+            <div class="gallery-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=900&q=85"
+                    alt="Hair Treatment"
+                >
+
+                <div class="gallery-label">
+                    Hair Restoration
+                </div>
+
+            </div>
+
+
+            <div class="gallery-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=900&q=85"
+                    alt="Hair Care"
+                >
+
+                <div class="gallery-label">
+                    Hair Care
+                </div>
+
+            </div>
+
+
+            <div class="gallery-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=900&q=85"
+                    alt="Hair Clinic"
+                >
+
+                <div class="gallery-label">
+                    Professional Hair Care
+                </div>
+
+            </div>
+
+
+            <div class="gallery-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1512690459411-b0fd7e4e3e86?auto=format&fit=crop&w=900&q=85"
+                    alt="Hair Transplant"
+                >
+
+                <div class="gallery-label">
+                    Hair Transplant
+                </div>
+
+            </div>
+
+
+            <div class="gallery-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=900&q=85"
+                    alt="Hair Styling"
+                >
+
+                <div class="gallery-label">
+                    Hair Restoration Care
+                </div>
+
+            </div>
+
+
+            <div class="gallery-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=900&q=85"
+                    alt="Hair Clinic Treatment"
+                >
+
+                <div class="gallery-label">
+                    Patient Care
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- BRANCHES -->
+<section class="branches" id="branches">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <small>OUR CLINICS</small>
+
+            <h2>आमच्या दोन शाखा</h2>
+
+            <p>
+                सोलापूर आणि पंढरपूर येथे consultation साठी भेट द्या.
+            </p>
+
+        </div>
+
+
+        <div class="branch-grid">
+
+
+            <!-- SOLAPUR -->
+            <div class="branch-card">
+
+                <h3>📍 सोलापूर ब्रँच</h3>
+
+                <p>
+                    <strong>हेअर डॉक्टर क्लिनिक व हेअर ट्रान्सप्लांट सेंटर</strong>
+                </p>
+
+                <p>
+                    301, उदय आर्केड,<br>
+                    शिवाजी महाराज चौक,<br>
+                    सोलापूर - 413002
+                </p>
+
+                <a
+                    href="tel:08855054343"
+                    class="branch-phone"
+                >
+                    📞 08855054343
+                </a>
+
+                <br><br>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=301%20Uday%20Arcade%20Shivaji%20Maharaj%20Chowk%20Solapur%20413002"
+                    target="_blank"
+                    class="btn btn-primary"
+                >
+                    Get Directions
+                </a>
+
+            </div>
+
+
+            <!-- PANDHARPUR -->
+            <div class="branch-card">
+
+                <h3>📍 पंढरपूर ब्रँच</h3>
+
+                <p>
+                    <strong>हेअर डॉक्टर क्लिनिक व हेअर ट्रान्सप्लांट सेंटर</strong>
+                </p>
+
+                <p>
+                    201, गुरुदत्त अपार्टमेंट,<br>
+                    महात्मा फुले नगर,<br>
+                    कराड रोड,<br>
+                    पंढरपूर - 413304
+                </p>
+
+                <a
+                    href="tel:08180935346"
+                    class="branch-phone"
+                >
+                    📞 08180935346
+                </a>
+
+                <br><br>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=201%20Gurudatta%20Apartment%20Mahatma%20Phule%20Nagar%20Karad%20Road%20Pandharpur%20413304"
+                    target="_blank"
+                    class="btn btn-primary"
+                >
+                    Get Directions
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- REVIEWS -->
+<section class="reviews">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <small>PATIENT EXPERIENCE</small>
+
+            <h2>Patients Say</h2>
+
+            <p>
+                खालील testimonials demo आहेत.
+                Actual patient reviews मिळाल्यावर येथे replace करा.
+            </p>
+
+        </div>
+
+
+        <div class="review-grid">
+
+            <div class="review-card">
+
+                <div class="stars">★★★★★</div>
+
+                <p>
+                    "Clinic मध्ये consultation खूप व्यवस्थित झाले.
+                    माझ्या hair fall बद्दल योग्य information मिळाली."
+                </p>
+
+                <div class="review-name">
+                    — Patient
+                </div>
+
+            </div>
+
+
+            <div class="review-card">
+
+                <div class="stars">★★★★★</div>
+
+                <p>
+                    "Doctor यांनी माझ्या केसांची स्थिती समजावून सांगून
+                    treatment options बद्दल चांगले मार्गदर्शन केले."
+                </p>
+
+                <div class="review-name">
+                    — Patient
+                </div>
+
+            </div>
+
+
+            <div class="review-card">
+
+                <div class="stars">★★★★★</div>
+
+                <p>
+                    "Staff आणि consultation experience चांगला होता.
+                    Clinic environment देखील professional आहे."
+                </p>
+
+                <div class="review-name">
+                    — Patient
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FAQ -->
+<section class="faq">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <small>FAQ</small>
+
+            <h2>Frequently Asked Questions</h2>
+
+        </div>
+
+
+        <div class="faq-container">
+
+            <details>
+
+                <summary>
+                    Hair Transplant म्हणजे काय?
+                </summary>
+
+                <p>
+                    Hair Transplant ही केस गळतीमुळे कमी झालेल्या किंवा
+                    टक्कल झालेल्या भागात केस पुनर्स्थापित करण्यासाठी
+                    केली जाणारी procedure आहे. योग्य पर्यायासाठी
+                    doctor consultation आवश्यक आहे.
+                </p>
+
+            </details>
+
+
+            <details>
+
+                <summary>
+                    Hair Transplant सगळ्यांसाठी योग्य आहे का?
+                </summary>
+
+                <p>
+                    प्रत्येक व्यक्तीची hair loss condition वेगळी असते.
+                    त्यामुळे procedure योग्य आहे की नाही हे doctor
+                    assessment नंतर ठरवले जाते.
+                </p>
+
+            </details>
+
+
+            <details>
+
+                <summary>
+                    Consultation साठी appointment कशी घ्यायची?
+                </summary>
+
+                <p>
+                    खालील appointment form भरू शकता किंवा थेट
+                    clinic वर फोन करून appointment घेऊ शकता.
+                </p>
+
+            </details>
+
+
+            <details>
+
+                <summary>
+                    सोलापूर आणि पंढरपूर दोन्ही ठिकाणी clinic आहे का?
+                </summary>
+
+                <p>
+                    होय. हेअर डॉक्टर क्लिनिक व हेअर ट्रान्सप्लांट
+                    सेंटरची सोलापूर आणि पंढरपूर येथे शाखा आहे.
+                </p>
+
+            </details>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- APPOINTMENT -->
+<section class="appointment" id="contact">
+
+    <div class="container appointment-grid">
+
+
+        <div class="appointment-text">
+
+            <h2>
+                तुमच्या केसांसाठी आजच Consultation घ्या
+            </h2>
+
+            <p>
+                Hair Fall, Hair Transplant किंवा Hair Restoration
+                बद्दल consultation घेण्यासाठी आम्हाला संपर्क करा.
+            </p>
+
+
+            <div class="contact-box">
+
+                <div>
+                    📞 <strong>Solapur:</strong>
+                    <a href="tel:08855054343">08855054343</a>
+                </div>
+
+                <div>
+                    📞 <strong>Pandharpur:</strong>
+                    <a href="tel:08180935346">08180935346</a>
+                </div>
+
+                <div>
+                    👩‍⚕️ <strong>Doctor:</strong>
+                    Dr. Sushma
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="form">
+
+            <h3>Book an Appointment</h3>
+
+            <form id="appointmentForm">
+
+                <div class="form-group">
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Your Name"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="Mobile Number"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <select id="branch" required>
+
+                        <option value="">
+                            Select Branch
+                        </option>
+
+                        <option value="Solapur">
+                            Solapur Branch
+                        </option>
+
+                        <option value="Pandharpur">
+                            Pandharpur Branch
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <select id="service" required>
+
+                        <option value="">
+                            Select Service
+                        </option>
+
+                        <option>
+                            Hair Transplant
+                        </option>
+
+                        <option>
+                            Hair Fall Treatment
+                        </option>
+
+                        <option>
+                            FUE Consultation
+                        </option>
+
+                        <option>
+                            DHI Consultation
+                        </option>
+
+                        <option>
+                            Beard Transplant
+                        </option>
+
+                        <option>
+                            Scalp Consultation
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <textarea
+                        id="message"
+                        placeholder="Message (Optional)"
+                    ></textarea>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="btn btn-primary"
+                >
+                    Send Appointment Request
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="container footer-grid">
+
+
+        <div>
+
+            <h3>
+                हेअर डॉक्टर क्लिनिक
+            </h3>
+
+            <p>
+                हेअर डॉक्टर क्लिनिक व हेअर ट्रान्सप्लांट सेंटर
+            </p>
+
+            <p style="margin-top:10px;">
+                Dr. Sushma
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h3>Quick Links</h3>
+
+            <a href="#home">Home</a>
+            <a href="#about">About Doctor</a>
+            <a href="#services">Services</a>
+            <a href="#gallery">Results</a>
+            <a href="#branches">Branches</a>
+            <a href="#contact">Appointment</a>
+
+        </div>
+
+
+        <div>
+
+            <h3>Contact</h3>
+
+            <p>
+                Solapur:
+                <a href="tel:08855054343">
+                    08855054343
+                </a>
+            </p>
+
+            <p>
+                Pandharpur:
+                <a href="tel:08180935346">
+                    08180935346
+                </a>
+            </p>
+
+        </div>
+
+
+    </div>
+
+
+    <div class="container copyright">
+
+        © <span id="year"></span>
+        हेअर डॉक्टर क्लिनिक व हेअर ट्रान्सप्लांट सेंटर.
+        All Rights Reserved.
+
+    </div>
+
+</footer>
+
+
+<!-- WHATSAPP -->
+<a
+    href="https://wa.me/918855054343?text=Hello%20Dr.%20Sushma%2C%20mujhe%20Hair%20Transplant%20ke%20liye%20appointment%20chahiye."
+    class="whatsapp"
+    target="_blank"
+    aria-label="Chat on WhatsApp"
+>
+    💬
+</a>
+
+
+<script>
+
+    /* MOBILE MENU */
+
+    function toggleMenu() {
+
+        document
+            .getElementById("navigation")
+            .classList.toggle("active");
+
+    }
+
+
+    /* CLOSE MOBILE MENU AFTER CLICK */
+
+    document
+        .querySelectorAll("#navigation a")
+        .forEach(function(link) {
+
+            link.addEventListener("click", function() {
+
+                document
+                    .getElementById("navigation")
+                    .classList.remove("active");
+
+            });
+
+        });
+
+
+    /* FOOTER YEAR */
+
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+
+
+    /* APPOINTMENT FORM -> WHATSAPP */
+
+    document
+        .getElementById("appointmentForm")
+        .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const name =
+                document.getElementById("name").value;
+
+            const phone =
+                document.getElementById("phone").value;
+
+            const branch =
+                document.getElementById("branch").value;
+
+            const service =
+                document.getElementById("service").value;
+
+            const message =
+                document.getElementById("message").value;
+
+
+            const whatsappMessage =
+                "Hello Dr. Sushma,%0A%0A" +
+                "Mujhe appointment chahiye.%0A%0A" +
+                "Name: " + encodeURIComponent(name) +
+                "%0AMobile: " + encodeURIComponent(phone) +
+                "%0ABranch: " + encodeURIComponent(branch) +
+                "%0AService: " + encodeURIComponent(service) +
+                "%0AMessage: " + encodeURIComponent(message);
+
+
+            window.open(
+                "https://wa.me/918855054343?text=" +
+                whatsappMessage,
+                "_blank"
+            );
+
+        });
+
+</script>
+
+</body>
+</html>
